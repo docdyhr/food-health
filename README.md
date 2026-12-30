@@ -1,6 +1,6 @@
 # Food & Health
 
-A private, evidence-graded knowledge base on how food affects health: which
+A personal, evidence-graded knowledge base on how food affects health: which
 foods, how much, how to prepare them, and which combinations (pairings) change
 what the body absorbs.
 
@@ -18,7 +18,6 @@ states a health effect that is not backed by a claim file.
 | `categories/` | Group of food pages: best supported foods first, what did not hold up | `superfoods.md` |
 | `goals/` | Target (organ or aim): ranked claims, who should not | `kidneys.md` |
 | `templates/` | Blank file for each of the above | |
-| `inbox/` | Backlog of notes still to be split into claims | `notes-backlog.md` |
 | `scripts/` | `validate.py` checks every file, `build_site.py` builds the website | |
 
 [PRIORITIES.md](PRIORITIES.md) ranks the pairings by likely health impact.

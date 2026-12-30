@@ -43,7 +43,8 @@ Read [SCHEMA.md](SCHEMA.md) first. Then follow these rules.
 
 ## Migrating notes
 
-`inbox/notes-backlog.md` lists the notes still to convert. For each note:
+`inbox/notes-backlog.md` lists the notes still to convert. It holds private note
+titles, so `inbox/` is gitignored: keep it local and never commit it. For each note:
 split it into claims marked `unverified`, then verify them topic by topic.
 Most of those notes are summaries of videos, so expect many claims to end up
 `mixed` or `against`.

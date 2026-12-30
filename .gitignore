@@ -2,3 +2,5 @@ build/
 site/
 .DS_Store
 __pycache__/
+# private note titles, local only
+inbox/
