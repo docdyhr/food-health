@@ -2,7 +2,7 @@
 id: superfoods
 type: category
 name: Superfoods
-foods: [olive-oil, walnuts, leafy-greens, broccoli, blueberries, sardines, avocado, beetroot, green-tea, dark-chocolate, pomegranate]
+foods: [olive-oil, walnuts, leafy-greens, broccoli, blueberries, sardines, avocado, beetroot, green-tea, tomato-paste, dark-chocolate, pomegranate]
 ---
 
 ## What this is
@@ -19,7 +19,8 @@ list means the food was checked, not that every claim about it held up.
 3. Eat a small handful of unsalted nuts a day, walnuts included.
 4. Eat sardines or another oily fish twice a week.
 5. Treat the rest as good food you enjoy: blueberries, avocado, beetroot, green
-   tea, dark chocolate and pomegranate.
+   tea, tomato paste, dark chocolate and pomegranate.
+6. Fry tomato paste in olive oil: [the oil raises blood lycopene](../claims/tomatoes-olive-oil-lycopene.md).
 
 The foods are listed with the best supported first.
 
@@ -29,6 +30,7 @@ The foods are listed with the best supported first.
 - Walnuts did not protect the brain: [two years of daily walnuts](../claims/walnuts-cognition-older-adults.md) made no difference to cognition in healthy older adults.
 - Fish did not help everyone: [the large cohorts](../claims/fish-cardiovascular-disease-cohorts.md) found a link in people with vascular disease, not in healthy people.
 - Pomegranate and urolithin A: [only about 40% of people](../claims/pomegranate-urolithin-a-conversion.md) make it from the juice.
+- Tomato and lycopene: [34 pooled trials](../claims/tomato-lycopene-risk-factors-meta-2023.md) found no change in cholesterol or blood pressure, though [one small tomato paste trial](../claims/tomato-paste-blood-pressure-trial.md) did lower raised blood pressure.
 - Broccoli sprout extract: [no effect on blood sugar](../claims/broccoli-sprout-extract-glycemic-control-kidney-disease.md) in people with diabetes and kidney disease.
 
 ## Named in the notes, not yet checked

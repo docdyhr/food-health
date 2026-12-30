@@ -24,4 +24,5 @@ turns brick red.
 
 ## Open questions
 
+- Does the combination improve any health outcome? The studies above measured absorption only.
 - How much oil is needed, and does the type of oil matter?

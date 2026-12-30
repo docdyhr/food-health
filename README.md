@@ -59,7 +59,7 @@ repo.
 
 Started 27 Dec 2026. Content so far: eggs and tomato paste (imported from
 notes), 22 pairings from a first literature pass, and since 30 Dec 2026 the
-[Superfoods](categories/superfoods.md) category with 11 foods. Most claims are
+[Superfoods](categories/superfoods.md) category with 12 foods. Most claims are
 graded from abstracts only. Goals cover the major organs and health
 protocols. Most are still stubs with research questions.
 

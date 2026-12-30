@@ -4,7 +4,7 @@ type: goal
 name: Heart and blood vessels
 kind: organ
 status: stub
-claims: [lycopene-blood-pressure, lycopene-ldl, eggs-cardiovascular-risk, eggs-ldl-saturated-fat, legumes-hba1c-type-2-diabetes, lycopene-endothelial-function, milk-tea-vascular-function, beetroot-juice-blood-pressure-meta-analysis, cocoa-blood-pressure, omega-3-cardiovascular-events, pomegranate-juice-blood-pressure, walnuts-ldl-cholesterol, cocoa-flavanols-cardiovascular-events, mediterranean-diet-secondary-prevention, nuts-mediterranean-diet-cardiovascular-events, olive-oil-mediterranean-diet-cardiovascular-events, anthocyanins-heart-attack-women, avocado-cardiovascular-disease-cohort, fish-cardiovascular-disease-cohorts, green-tea-mortality, olive-oil-mortality-cohort, vegetable-nitrate-cardiovascular-disease, beetroot-juice-hypertension-four-weeks, blueberries-vascular-function, cruciferous-vegetables-blood-pressure, high-glucoraphanin-broccoli-ldl, olive-oil-polyphenols-hdl-oxidized-ldl, sardines-prediabetes-diabetes-risk]
+claims: [tomato-paste-blood-pressure-trial, tomato-forms-blood-pressure-network, tomato-lycopene-risk-factors-meta-2023, tomato-products-ldl, tomato-rich-diet-risk-markers-trial, tomato-cardiovascular-mortality-korea, lycopene-blood-pressure, lycopene-ldl, eggs-cardiovascular-risk, eggs-ldl-saturated-fat, legumes-hba1c-type-2-diabetes, lycopene-endothelial-function, milk-tea-vascular-function, beetroot-juice-blood-pressure-meta-analysis, cocoa-blood-pressure, omega-3-cardiovascular-events, pomegranate-juice-blood-pressure, walnuts-ldl-cholesterol, cocoa-flavanols-cardiovascular-events, mediterranean-diet-secondary-prevention, nuts-mediterranean-diet-cardiovascular-events, olive-oil-mediterranean-diet-cardiovascular-events, anthocyanins-heart-attack-women, avocado-cardiovascular-disease-cohort, fish-cardiovascular-disease-cohorts, green-tea-mortality, olive-oil-mortality-cohort, vegetable-nitrate-cardiovascular-disease, beetroot-juice-hypertension-four-weeks, blueberries-vascular-function, cruciferous-vegetables-blood-pressure, high-glucoraphanin-broccoli-ldl, olive-oil-polyphenols-hdl-oxidized-ldl, sardines-prediabetes-diabetes-risk]
 ---
 
 ## Scope
@@ -19,8 +19,14 @@ before large dietary changes.
 
 ## Evidence
 
-- [Lycopene and blood pressure](../claims/lycopene-blood-pressure.md): tier 5, about 5 mmHg systolic
-- [Lycopene and LDL](../claims/lycopene-ldl.md): tier 5, only at 25 mg a day or more
+- [Lycopene and blood pressure](../claims/lycopene-blood-pressure.md): tier 5, mixed, about 5 mmHg systolic in one analysis, none in a larger one
+- [Lycopene and LDL](../claims/lycopene-ldl.md): tier 5, mixed, only at 25 mg a day or more
+- [Tomato products and LDL](../claims/tomato-products-ldl.md): tier 5, mixed
+- [Tomato foods and blood pressure, pooled](../claims/tomato-forms-blood-pressure-network.md): tier 5, against, only an extract worked
+- [Tomato, lycopene and heart risk markers, pooled](../claims/tomato-lycopene-risk-factors-meta-2023.md): tier 5, against
+- [Tomatoes and cardiovascular deaths](../claims/tomato-cardiovascular-mortality-korea.md): tier 3, supports, an association
+- [Tomato paste and blood pressure](../claims/tomato-paste-blood-pressure-trial.md): tier 2, supports, clearest when blood pressure is raised
+- [Tomato-rich diet in healthy adults](../claims/tomato-rich-diet-risk-markers-trial.md): tier 2, against
 - [Beetroot juice lowers blood pressure in people with hypertension](../claims/beetroot-juice-blood-pressure-meta-analysis.md): tier 5, supports
 - [Flavanol-rich cocoa and chocolate lower blood pressure slightly](../claims/cocoa-blood-pressure.md): tier 5, supports
 - [Taking more EPA and DHA, mostly as capsules, prevents cardiovascular events](../claims/omega-3-cardiovascular-events.md): tier 5, mixed

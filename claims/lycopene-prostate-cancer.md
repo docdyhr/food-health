@@ -1,36 +1,40 @@
 ---
 id: lycopene-prostate-cancer
 type: claim
-statement: Higher lycopene or tomato intake lowers prostate cancer risk.
+statement: Higher lycopene intake lowers prostate cancer risk.
 subjects: [tomato-paste, lycopene]
 goals: [prostate]
-dose: 10 to 15 mg lycopene a day was the video presenter's target, about 2 to 3 tbsp tomato paste
-population: men in a large US cohort
+dose: in the Spanish cohort the link appeared above about 5 mg lycopene a day, about 1 tbsp tomato paste
+population: 47,365 US men, and 2,970 Spanish men at high heart risk
 design: observational
 outcome: clinical
 tier: 3
 direction: mixed
-funding: not recorded
-review: imported
-reviewed: 2026-12-27
+funding: US National Institutes of Health; Instituto de Salud Carlos III and other Spanish public funders
+review: abstract
+reviewed: 2026-12-30
 sources:
-  - https://pubmed.ncbi.nlm.nih.gov/11880478/
-  - https://pubmed.ncbi.nlm.nih.gov/17623802/
+  - https://doi.org/10.1093/jnci/94.5.391
+  - https://doi.org/10.1186/s12916-025-04440-0
+  - https://doi.org/10.1093/jnci/djm037
 cautions: Does not replace screening or treatment.
 conflicts_with: []
 ---
 
 ## What was measured
 
-Prostate cancer diagnoses in men grouped by tomato product intake.
+Prostate cancer diagnoses by lycopene intake. Risk was 16% lower with the
+highest intake in the US men, and 54% lower in the Spanish men, where only 104
+cases occurred.
 
 ## What it does not show
 
-Cause and effect. The source video claimed 35% lower risk. Longer follow-up of
-the cohort found about 16%. The FDA review (second source) found no credible
-evidence for lycopene itself and very limited evidence for tomatoes.
+Cause and effect. The FDA review (third source) found no credible evidence for
+lycopene and very limited evidence for tomatoes, though it predates the Spanish
+study.
 
 ## Notes
 
-Imported from the Notes entry "Health Food - Lycopene (Tomato Paste)". Sources
-not re-read on import. The dose is a presenter's target, not a studied dose.
+First imported from the Notes entry "Health Food - Lycopene (Tomato Paste)". The
+abstracts were read on 30 December 2026. Tomato sauce has
+[its own claim](tomato-sauce-prostate-cancer.md).

@@ -4,7 +4,7 @@ type: goal
 name: Prostate health
 kind: organ
 status: stub
-claims: [lycopene-prostate-cancer]
+claims: [tomato-sauce-prostate-cancer, lycopene-prostate-cancer]
 ---
 
 ## Scope
@@ -18,7 +18,8 @@ treatment.
 
 ## Evidence
 
-- [Lycopene or tomato intake and prostate cancer risk](../claims/lycopene-prostate-cancer.md): tier 3, mixed
+- [Tomato sauce and prostate cancer](../claims/tomato-sauce-prostate-cancer.md): tier 3, supports, an association
+- [Lycopene intake and prostate cancer risk](../claims/lycopene-prostate-cancer.md): tier 3, mixed
 
 ## Questions to research
 
