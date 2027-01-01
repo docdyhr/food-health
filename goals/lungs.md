@@ -4,7 +4,7 @@ type: goal
 name: Lungs
 kind: organ
 status: stub
-claims: []
+claims: [honey-cough-children, honey-upper-respiratory-infection]
 ---
 
 ## Scope
@@ -17,7 +17,8 @@ No specific group identified yet.
 
 ## Evidence
 
-None yet.
+- [Honey eases an acute cough in children better than no treatment](../claims/honey-cough-children.md): tier 5, supports
+- [Honey eases the symptoms of a cold better than usual care](../claims/honey-upper-respiratory-infection.md): tier 5, mixed
 
 ## Questions to research
 

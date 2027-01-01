@@ -35,10 +35,10 @@ The foods are listed with the best supported first.
 
 ## Named in the notes, not yet checked
 
-Garlic, ginger, turmeric, mushrooms, natto, kefir and other fermented foods,
-okra, artichoke, leeks, pumpkin seeds, chia seeds, flax seeds, pistachios, pine
-nuts and pesto, perilla oil, black seed oil, coconut oil, mankai (duckweed),
-parsley, soy and bean sprouts. A food joins this category when it has a food
+Natto, kefir and other fermented foods, okra, artichoke, leeks, pumpkin seeds,
+chia seeds, pistachios, pine nuts and pesto, perilla oil, black seed oil, coconut oil, mankai (duckweed),
+parsley, soy and bean sprouts. Garlic, ginger, turmeric, mushrooms and flaxseed
+are now under [Food as medicine](food-as-medicine.md). A food joins this category when it has a food
 page with at least one claim studied in people.
 
 ## Who should ask a doctor first

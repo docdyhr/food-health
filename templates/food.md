@@ -24,6 +24,11 @@ Kitchen units next to the studied dose.
 
 - [Claim statement](../claims/claim-id.md): tier, one-line result
 
+## Traditional use
+
+Optional. Who used it and for what, with a source. This is history, not
+evidence.
+
 ## Not yet checked
 
 ## Who should ask a doctor first

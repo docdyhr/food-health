@@ -4,7 +4,7 @@ type: goal
 name: Eyes
 kind: organ
 status: stub
-claims: []
+claims: [goji-berries-macular-pigment]
 ---
 
 ## Scope
@@ -17,7 +17,7 @@ No specific group identified yet.
 
 ## Evidence
 
-None yet.
+- [Eating goji berries regularly raises macular pigment in the eye](../claims/goji-berries-macular-pigment.md): tier 2, mixed
 
 ## Questions to research
 

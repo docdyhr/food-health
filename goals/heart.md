@@ -4,7 +4,7 @@ type: goal
 name: Heart and blood vessels
 kind: organ
 status: stub
-claims: [tomato-paste-blood-pressure-trial, tomato-forms-blood-pressure-network, tomato-lycopene-risk-factors-meta-2023, tomato-products-ldl, tomato-rich-diet-risk-markers-trial, tomato-cardiovascular-mortality-korea, lycopene-blood-pressure, lycopene-ldl, eggs-cardiovascular-risk, eggs-ldl-saturated-fat, legumes-hba1c-type-2-diabetes, lycopene-endothelial-function, milk-tea-vascular-function, beetroot-juice-blood-pressure-meta-analysis, cocoa-blood-pressure, omega-3-cardiovascular-events, pomegranate-juice-blood-pressure, walnuts-ldl-cholesterol, cocoa-flavanols-cardiovascular-events, mediterranean-diet-secondary-prevention, nuts-mediterranean-diet-cardiovascular-events, olive-oil-mediterranean-diet-cardiovascular-events, anthocyanins-heart-attack-women, avocado-cardiovascular-disease-cohort, fish-cardiovascular-disease-cohorts, green-tea-mortality, olive-oil-mortality-cohort, vegetable-nitrate-cardiovascular-disease, beetroot-juice-hypertension-four-weeks, blueberries-vascular-function, cruciferous-vegetables-blood-pressure, high-glucoraphanin-broccoli-ldl, olive-oil-polyphenols-hdl-oxidized-ldl, sardines-prediabetes-diabetes-risk]
+claims: [tomato-paste-blood-pressure-trial, tomato-forms-blood-pressure-network, tomato-lycopene-risk-factors-meta-2023, tomato-products-ldl, tomato-rich-diet-risk-markers-trial, tomato-cardiovascular-mortality-korea, lycopene-blood-pressure, lycopene-ldl, eggs-cardiovascular-risk, eggs-ldl-saturated-fat, legumes-hba1c-type-2-diabetes, lycopene-endothelial-function, milk-tea-vascular-function, beetroot-juice-blood-pressure-meta-analysis, cocoa-blood-pressure, omega-3-cardiovascular-events, pomegranate-juice-blood-pressure, walnuts-ldl-cholesterol, cocoa-flavanols-cardiovascular-events, mediterranean-diet-secondary-prevention, nuts-mediterranean-diet-cardiovascular-events, olive-oil-mediterranean-diet-cardiovascular-events, anthocyanins-heart-attack-women, avocado-cardiovascular-disease-cohort, fish-cardiovascular-disease-cohorts, green-tea-mortality, olive-oil-mortality-cohort, vegetable-nitrate-cardiovascular-disease, beetroot-juice-hypertension-four-weeks, blueberries-vascular-function, cruciferous-vegetables-blood-pressure, high-glucoraphanin-broccoli-ldl, olive-oil-polyphenols-hdl-oxidized-ldl, sardines-prediabetes-diabetes-risk, psyllium-ldl-cholesterol, garlic-blood-pressure, garlic-ldl-cholesterol, flaxseed-blood-pressure, flaxseed-blood-pressure-diabetes, hibiscus-tea-blood-pressure, hibiscus-simvastatin-interaction, licorice-blood-pressure, chinese-heart-healthy-diet-blood-pressure]
 ---
 
 ## Scope
@@ -32,6 +32,13 @@ before large dietary changes.
 - [Taking more EPA and DHA, mostly as capsules, prevents cardiovascular events](../claims/omega-3-cardiovascular-events.md): tier 5, mixed
 - [Pomegranate juice lowers blood pressure](../claims/pomegranate-juice-blood-pressure.md): tier 5, mixed
 - [Eating walnuts regularly lowers LDL cholesterol without weight gain](../claims/walnuts-ldl-cholesterol.md): tier 5, supports
+- [Taking psyllium husk every day lowers LDL cholesterol](../claims/psyllium-ldl-cholesterol.md): tier 5, supports
+- [Garlic supplements lower blood pressure a little](../claims/garlic-blood-pressure.md): tier 5, supports
+- [Garlic supplements lower LDL cholesterol a little](../claims/garlic-ldl-cholesterol.md): tier 5, supports
+- [Eating flaxseed every day lowers blood pressure](../claims/flaxseed-blood-pressure.md): tier 5, mixed
+- [Flaxseed lowers blood pressure and LDL cholesterol in people with diabetes](../claims/flaxseed-blood-pressure-diabetes.md): tier 5, against
+- [Hibiscus lowers blood pressure, most in people whose pressure is raised](../claims/hibiscus-tea-blood-pressure.md): tier 5, supports
+- [Eating licorice every day raises blood pressure](../claims/licorice-blood-pressure.md): tier 5, supports
 - [A daily cocoa flavanol supplement prevents cardiovascular events in older adults](../claims/cocoa-flavanols-cardiovascular-events.md): tier 4, mixed
 - [In people who already have coronary heart disease, a Mediterranean diet prevents more cardiovascular events than a low-fat diet](../claims/mediterranean-diet-secondary-prevention.md): tier 4, supports
 - [A Mediterranean diet with a daily portion of mixed nuts prevents heart attacks, strokes and cardiovascular deaths better than advice to eat less fat](../claims/nuts-mediterranean-diet-cardiovascular-events.md): tier 4, supports
@@ -53,6 +60,8 @@ before large dietary changes.
 - [Broccoli bred to be high in glucoraphanin lowers LDL cholesterol more than standard broccoli](../claims/high-glucoraphanin-broccoli-ldl.md): tier 2, supports
 - [Olive oil with more polyphenols raises HDL and lowers oxidized LDL more than olive oil with few polyphenols](../claims/olive-oil-polyphenols-hdl-oxidized-ldl.md): tier 2, supports
 - [Eating sardines twice a week for a year lowers the risk score for type 2 diabetes in older adults with prediabetes](../claims/sardines-prediabetes-diabetes-risk.md): tier 2, supports
+- [Drinking hibiscus lowers the amount of simvastatin that reaches the blood](../claims/hibiscus-simvastatin-interaction.md): tier 2, supports
+- [A heart-healthy version of everyday Chinese cooking lowers blood pressure](../claims/chinese-heart-healthy-diet-blood-pressure.md): tier 2, supports
 
 ## Questions to research
 

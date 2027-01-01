@@ -4,7 +4,7 @@ type: goal
 name: Bones and joints
 kind: organ
 status: stub
-claims: []
+claims: [turmeric-knee-osteoarthritis]
 ---
 
 ## Scope
@@ -17,7 +17,7 @@ People who have had kidney stones should read the kidney page before taking calc
 
 ## Evidence
 
-None yet.
+- [Turmeric or curcumin supplements ease knee osteoarthritis pain](../claims/turmeric-knee-osteoarthritis.md): tier 5, supports
 
 ## Questions to research
 

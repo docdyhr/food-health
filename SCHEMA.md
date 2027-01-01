@@ -75,7 +75,10 @@ Raise the status only after doing the reading it names.
 `id`, `type: food`, `name`, `claims` (list), `pairings` (list, optional).
 
 Body sections: Essence, How to use, Amount, Evidence (links to claims),
-Not yet checked, Who should ask a doctor first.
+Traditional use (optional), Not yet checked, Who should ask a doctor first.
+
+Traditional use says who used the food and for what, with a source. It is
+history, never evidence, and must not say or suggest that the use works.
 
 ## Pairing (`pairings/`)
 

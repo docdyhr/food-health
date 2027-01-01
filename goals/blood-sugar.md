@@ -4,7 +4,7 @@ type: goal
 name: Blood sugar and diabetes
 kind: protocol
 status: active
-claims: [pulses-glycaemic-control-meta-analysis, vinegar-long-term-glycemic-control, vinegar-postprandial-glucose, eggs-type-2-diabetes, food-order-hba1c-five-year-cohort, almonds-bread-glycemic-response, beans-rice-glycemic-response, food-order-glucose-prediabetes, food-order-glucose-type-2-diabetes, food-order-hba1c-type-2-diabetes, food-order-prediabetes-16-weeks, legumes-hba1c-type-2-diabetes, broccoli-sprout-extract-glycemic-control-kidney-disease, sardines-glycemic-control-type-2-diabetes, sardines-prediabetes-diabetes-risk]
+claims: [pulses-glycaemic-control-meta-analysis, vinegar-long-term-glycemic-control, vinegar-postprandial-glucose, eggs-type-2-diabetes, food-order-hba1c-five-year-cohort, almonds-bread-glycemic-response, beans-rice-glycemic-response, food-order-glucose-prediabetes, food-order-glucose-type-2-diabetes, food-order-hba1c-type-2-diabetes, food-order-prediabetes-16-weeks, legumes-hba1c-type-2-diabetes, broccoli-sprout-extract-glycemic-control-kidney-disease, sardines-glycemic-control-type-2-diabetes, sardines-prediabetes-diabetes-risk, psyllium-hba1c-type-2-diabetes, flaxseed-blood-pressure-diabetes, fenugreek-hba1c-type-2-diabetes, cinnamon-type-2-diabetes]
 ---
 
 ## Scope
@@ -24,6 +24,10 @@ Nearly all of this was studied in people with type 2 diabetes or prediabetes.
 - [Eating pulses regularly improves markers of longer-term blood sugar control](../claims/pulses-glycaemic-control-meta-analysis.md): tier 5, supports
 - [Taking vinegar daily for weeks improves long-term blood sugar control in people with type 2 diabetes](../claims/vinegar-long-term-glycemic-control.md): tier 5, mixed
 - [Vinegar taken with a meal lowers the rise in blood glucose and insulin after it](../claims/vinegar-postprandial-glucose.md): tier 5, supports
+- [Taking psyllium lowers HbA1c in people with diabetes](../claims/psyllium-hba1c-type-2-diabetes.md): tier 5, supports
+- [Flaxseed lowers blood pressure and LDL cholesterol in people with diabetes](../claims/flaxseed-blood-pressure-diabetes.md): tier 5, against
+- [Fenugreek seed lowers HbA1c in people with type 2 diabetes or prediabetes](../claims/fenugreek-hba1c-type-2-diabetes.md): tier 5, supports
+- [Cinnamon improves blood sugar control in type 2 diabetes](../claims/cinnamon-type-2-diabetes.md): tier 5, mixed
 - [Eating eggs regularly raises the risk of type 2 diabetes](../claims/eggs-type-2-diabetes.md): tier 3, mixed
 - [Dietitian-led advice to eat vegetables before carbohydrate is followed by better blood sugar control over five years in type 2 diabetes](../claims/food-order-hba1c-five-year-cohort.md): tier 3, supports
 - [Eating almonds with white bread lowers the blood glucose response to the bread](../claims/almonds-bread-glycemic-response.md): tier 2, supports

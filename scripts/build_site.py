@@ -220,7 +220,7 @@ def food_card(fid, f, body, docs, ranked, up):
 
 def page(title, content, up, active=""):
     nav = [("index.html", "Home"), ("goals.html", "Goals"), ("explorer.html", "Pairings"),
-           ("foods.html", "Foods"), ("categories/superfoods.html", "Superfoods"), ("priorities.html", "Priorities"), ("evidence.html", "How to read this")]
+           ("foods.html", "Foods"), ("categories/superfoods.html", "Superfoods"), ("categories/food-as-medicine.html", "Food as medicine"), ("priorities.html", "Priorities"), ("evidence.html", "How to read this")]
     links = "".join(f'<a href="{up}{href}"{" class=on" if label == active else ""}>{label}</a>' for href, label in nav)
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

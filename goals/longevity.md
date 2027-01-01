@@ -4,7 +4,7 @@ type: goal
 name: Longevity and mitochondria
 kind: protocol
 status: active
-claims: [cruciferous-vegetables-mortality, fish-cardiovascular-disease-cohorts, green-tea-mortality, olive-oil-mortality-cohort, pomegranate-urolithin-a-conversion]
+claims: [cruciferous-vegetables-mortality, fish-cardiovascular-disease-cohorts, green-tea-mortality, olive-oil-mortality-cohort, pomegranate-urolithin-a-conversion, mushrooms-mortality]
 ---
 
 ## Scope
@@ -21,6 +21,7 @@ People on warfarin should keep green vegetables and green tea steady.
 - [People who eat fish at least twice a week have fewer cardiovascular events and die earlier less often](../claims/fish-cardiovascular-disease-cohorts.md): tier 3, mixed
 - [People who drink several cups of green tea a day die earlier less often than people who drink less than one](../claims/green-tea-mortality.md): tier 3, supports
 - [People who eat more than half a tablespoon of olive oil a day die earlier less often than people who rarely eat it](../claims/olive-oil-mortality-cohort.md): tier 3, supports
+- [People who eat mushrooms die earlier a little less often](../claims/mushrooms-mortality.md): tier 3, supports
 - [Most people turn the ellagitannins in pomegranate juice into urolithin A](../claims/pomegranate-urolithin-a-conversion.md): tier 2, against
 
 ## Questions to research

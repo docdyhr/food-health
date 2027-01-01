@@ -4,7 +4,7 @@ type: goal
 name: Liver
 kind: organ
 status: active
-claims: [coffee-cirrhosis, choline-deprivation-fatty-liver, low-free-sugar-diet-fatty-liver, mediterranean-diet-liver-fat]
+claims: [coffee-cirrhosis, choline-deprivation-fatty-liver, low-free-sugar-diet-fatty-liver, mediterranean-diet-liver-fat, turmeric-supplements-liver-injury]
 ---
 
 ## Scope
@@ -18,6 +18,7 @@ People with diagnosed liver disease should follow their clinic.
 ## Evidence
 
 - [People who drink more coffee develop cirrhosis less often](../claims/coffee-cirrhosis.md): tier 3, supports
+- [Turmeric supplements can cause serious liver injury in some people](../claims/turmeric-supplements-liver-injury.md): tier 3, supports
 - [Too little choline in the diet causes fatty liver or muscle damage in most men and postmenopausal women](../claims/choline-deprivation-fatty-liver.md): tier 2, supports
 - [Cutting free sugars reduces liver fat in adolescents with fatty liver](../claims/low-free-sugar-diet-fatty-liver.md): tier 2, supports
 - [A Mediterranean diet reduces liver fat in people with fatty liver, even without weight loss](../claims/mediterranean-diet-liver-fat.md): tier 2, supports

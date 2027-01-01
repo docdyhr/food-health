@@ -16,11 +16,17 @@ claims: [curcumin-piperine-bioavailability]
 Add freshly ground black pepper whenever you cook with turmeric. The study used
 pure compounds in large doses, so the size of the effect in food is unknown.
 
+This is about cooking. Do not copy it with supplements: turmeric pills, some
+with black pepper extract, have caused serious liver injury.
+
 ## What the evidence shows
 
 - [Piperine raises curcumin levels in
   blood](../claims/curcumin-piperine-bioavailability.md): tier 2.
   Bioavailability up 2000% from a near-zero baseline. Absorption only.
+- [Turmeric supplements can cause serious liver
+  injury](../claims/turmeric-supplements-liver-injury.md): tier 3, ten cases.
+  Three of seven products tested contained piperine.
 
 ## Open questions
 
